@@ -13,6 +13,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ItogDelegate", "ItogDelegat
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "test", "test\test.csproj", "{9031944D-71AB-4838-A1D0-EE6EA7574E18}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "event", "event\event.csproj", "{C7037689-4864-4F24-91CC-8BBBA2987A95}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeeMachineSystem", "CoffeeMachineSystem\CoffeeMachineSystem.csproj", "{AA6C40C5-3E36-4656-AE91-05120841C1DB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +43,14 @@ Global
 		{9031944D-71AB-4838-A1D0-EE6EA7574E18}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9031944D-71AB-4838-A1D0-EE6EA7574E18}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9031944D-71AB-4838-A1D0-EE6EA7574E18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7037689-4864-4F24-91CC-8BBBA2987A95}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7037689-4864-4F24-91CC-8BBBA2987A95}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7037689-4864-4F24-91CC-8BBBA2987A95}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7037689-4864-4F24-91CC-8BBBA2987A95}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA6C40C5-3E36-4656-AE91-05120841C1DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA6C40C5-3E36-4656-AE91-05120841C1DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA6C40C5-3E36-4656-AE91-05120841C1DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA6C40C5-3E36-4656-AE91-05120841C1DB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
